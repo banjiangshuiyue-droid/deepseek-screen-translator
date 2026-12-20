@@ -1,0 +1,26 @@
+# Gradle & Android Studio
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Signing keys & Secrets (严禁提交任何密钥文件)
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+secrets.properties
+keystore.properties
+google-services.json

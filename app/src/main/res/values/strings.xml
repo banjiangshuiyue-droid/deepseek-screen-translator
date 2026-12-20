@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DeepSeek 屏幕翻译</string>
+    <string name="notification_channel_name">实时屏幕翻译服务</string>
+    <string name="notification_channel_desc">保持屏幕采集与悬浮译文渲染运行的前台通知</string>
+    <string name="notification_title">实时屏幕翻译运行中</string>
+    <string name="notification_text">点击悬浮球可单次翻译，长按切换实时自动翻译</string>
+    <string name="notification_action_stop">停止服务</string>
+</resources>
