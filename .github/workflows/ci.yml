@@ -24,7 +24,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run Lint, Unit Tests and Debug Build
-        run: gradle lint testDebugUnitTest assembleDebug
+        run: ./gradlew lint testDebugUnitTest assembleDebug
 
       - name: Upload Debug APKs
         uses: actions/upload-artifact@v4
